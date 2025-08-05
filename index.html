@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic: Unlocking the High-Potential Turkish Student Market for New Zealand</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F0F5FA; 
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .kpi-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .kpi-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .kpi-number {
+            font-size: 4rem;
+            font-weight: 900;
+            line-height: 1;
+        }
+        .kpi-label {
+            font-size: 1.125rem;
+            margin-top: 0.5rem;
+        }
+        .flowchart-step {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem 1.5rem;
+            border-radius: 0.5rem;
+            border: 2px solid;
+            text-align: center;
+            font-weight: 600;
+            min-height: 80px;
+        }
+        .flowchart-arrow {
+            font-size: 2.5rem;
+            font-weight: 200;
+            margin: 1rem 0;
+            text-align: center;
+        }
+        .comparison-card {
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#00449E] mb-4">Unlocking the Turkish Market</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">A strategic analysis of the high-value opportunity for New Zealand education providers.</p>
+        </header>
+
+        <main class="space-y-16">
+            
+            <section id="the-paradox" class="bg-white rounded-lg shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-center text-[#005CB9] mb-6">The Paradox: A Misleading Statistic Hides a Golden Opportunity</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                    <div class="md:col-span-1 text-center">
+                        <div class="kpi-card border-2 border-[#E53E3E]">
+                            <p class="kpi-number text-[#E53E3E]">37%</p>
+                            <p class="kpi-label text-gray-700">NZ Visa Approval Rate for Turkey (2023)</p>
+                        </div>
+                        <p class="mt-4 text-gray-600">This alarming figure doesn't reflect student quality, but a historical lack of expert application management.</p>
+                    </div>
+                    <div class="md:col-span-2">
+                        <div class="chart-container h-64 md:h-80">
+                            <canvas id="visaApprovalComparisonChart"></canvas>
+                        </div>
+                         <p class="text-center text-gray-600 mt-4">The low approval rate for New Zealand is a clear outlier, indicating a problem of process, not potential. Turkish students are successfully accepted by other high-standard nations.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="student-profile">
+                <h2 class="text-3xl font-bold text-center text-[#005CB9] mb-8">Deconstructing the Market: A Reservoir of High-Value Students</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="kpi-card bg-[#0073D4] text-white">
+                        <p class="kpi-number">$30,000+</p>
+                        <p class="kpi-label">Annual Fees for Elite Private High Schools in Turkey</p>
+                        <p class="mt-4 text-gray-200">Turkish families are already investing heavily in premium education and are well-positioned for a high-quality international experience.</p>
+                    </div>
+                    <div class="kpi-card bg-[#418FDE] text-white">
+                         <div class="text-6xl font-black">1 in 3</div>
+                         <p class="kpi-label mt-4">High school graduates who secure a domestic university place.</p>
+                        <p class="mt-4 text-gray-200">Intense domestic competition creates a large, motivated pool of students actively seeking international options.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="global-context">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-3xl font-bold text-center text-[#005CB9] mb-2">The Global Footprint of Turkish Students</h2>
+                    <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">Turkish students are already a significant presence in top-tier destinations, proving their capability to navigate complex visa processes when applications are prepared correctly.</p>
+                    <div class="chart-container h-96 md:h-[450px]">
+                        <canvas id="turkishStudentsAbroadChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="nz-vs-aus">
+                <h2 class="text-3xl font-bold text-center text-[#005CB9] mb-8">The Shifting Landscape: New Zealand's New Competitive Edge</h2>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="comparison-card bg-green-50 border-2 border-green-500">
+                        <h3 class="text-2xl font-bold text-green-800 mb-4">New Zealand's Welcome Mat <span class="text-3xl">🇳🇿</span></h3>
+                        <ul class="space-y-3 text-lg text-gray-700">
+                            <li class="flex items-start"><span class="text-green-600 font-bold text-2xl mr-3">✓</span> <div><strong>Growth Strategy:</strong> Actively increasing student numbers by 35,000.</div></li>
+                            <li class="flex items-start"><span class="text-green-600 font-bold text-2xl mr-3">✓</span> <div><strong>Work Rights:</strong> Increasing in-study work to 25 hours/week.</div></li>
+                            <li class="flex items-start"><span class="text-green-600 font-bold text-2xl mr-3">✓</span> <div><strong>Pathways:</strong> Exploring new, flexible post-study work visas.</div></li>
+                            <li class="flex items-start"><span class="text-green-600 font-bold text-2xl mr-3">✓</span> <div><strong>Environment:</strong> Stable, predictable, and welcoming policies.</div></li>
+                        </ul>
+                    </div>
+                    <div class="comparison-card bg-red-50 border-2 border-red-500">
+                        <h3 class="text-2xl font-bold text-red-800 mb-4">Australia's New Barriers <span class="text-3xl">🇦🇺</span></h3>
+                        <ul class="space-y-3 text-lg text-gray-700">
+                            <li class="flex items-start"><span class="text-red-600 font-bold text-2xl mr-3">✗</span> <div><strong>Restrictive Policies:</strong> Actively trying to reduce student numbers.</div></li>
+                            <li class="flex items-start"><span class="text-red-600 font-bold text-2xl mr-3">✗</span> <div><strong>Financial Hurdles:</strong> Visa fees have more than doubled.</div></li>
+                            <li class="flex items-start"><span class="text-red-600 font-bold text-2xl mr-3">✗</span> <div><strong>Work Rights:</strong> Post-study work rights have been shortened.</div></li>
+                            <li class="flex items-start"><span class="text-red-600 font-bold text-2xl mr-3">✗</span> <div><strong>Environment:</strong> Policy uncertainty is creating student hesitation.</div></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="the-solution">
+                 <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-3xl font-bold text-center text-[#005CB9] mb-2">The Solution: A Proven Blueprint for Success</h2>
+                    <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">Our "Quality Agent, Quality Student" methodology transforms potential into successful enrolments by systematically addressing historical failure points.</p>
+                    <div class="flex flex-col md:flex-row justify-center items-center md:items-stretch gap-4">
+                        <div class="flowchart-step border-[#0073D4] text-[#0073D4] bg-[#EBF8FF]">1. Meticulous, Tech-Enhanced Screening</div>
+                        <div class="flowchart-arrow text-[#7DB1E8]">→</div>
+                        <div class="flowchart-step border-[#005CB9] text-[#005CB9] bg-[#EBF8FF]">2. Expert Financial Fortification</div>
+                        <div class="flowchart-arrow text-[#7DB1E8]">→</div>
+                        <div class="flowchart-step border-[#00449E] text-[#00449E] bg-[#EBF8FF]">3. Professional SOP Guidance</div>
+                        <div class="flowchart-arrow text-[#7DB1E8]">→</div>
+                        <div class="flowchart-step bg-green-600 text-white border-green-600">✓ Success</div>
+                    </div>
+                 </div>
+            </section>
+
+            <section id="proof" class="text-center">
+                <h2 class="text-3xl font-bold text-[#005CB9] mb-4">Proof of Concept & The Path Forward</h2>
+                <div class="kpi-card max-w-md mx-auto bg-white">
+                    <p class="kpi-number text-[#0073D4]">3 Weeks</p>
+                    <p class="kpi-label text-gray-700">Recent Language School Visa Approval</p>
+                </div>
+                <p class="mt-6 text-xl text-gray-600 max-w-3xl mx-auto">This rapid success demonstrates that with the right strategy, the Turkish market is responsive and ready. By partnering together, we can build a robust and reliable pipeline of exceptional students for your institution.</p>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-16 pt-8 border-t border-gray-300">
+            <p class="text-gray-500">Strategic Analysis for New Zealand Education Partners | August 2025</p>
+        </footer>
+    </div>
+
+    <script>
+        const wrapLabel = (label, maxWidth) => {
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + ' ' + word).length > maxWidth) {
+                    lines.push(currentLine);
+                    currentLine = word;
+                } else {
+                    currentLine = currentLine ? currentLine + ' ' + word : word;
+                }
+            });
+            lines.push(currentLine);
+            return lines;
+        };
+        
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const commonChartOptions = {
+            maintainAspectRatio: false,
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'bottom',
+                    labels: {
+                        font: {
+                            size: 14,
+                            family: 'Inter'
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    },
+                    bodyFont: {
+                        size: 14,
+                        family: 'Inter'
+                    },
+                    titleFont: {
+                        size: 16,
+                        family: 'Inter',
+                        weight: 'bold'
+                    }
+                }
+            }
+        };
+
+        const brilliantBlues = {
+            darkest: '#00449E',
+            dark: '#005CB9',
+            medium: '#0073D4',
+            light: '#418FDE',
+            lightest: '#7DB1E8'
+        };
+
+        const visaApprovalCtx = document.getElementById('visaApprovalComparisonChart').getContext('2d');
+        new Chart(visaApprovalCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['NZ Approval Rate for Turkey', 'Typical Approval Rate for Other Nations'],
+                datasets: [{
+                    label: 'Visa Approval Rate',
+                    data: [37, 63],
+                    backgroundColor: ['#E53E3E', brilliantBlues.lightest],
+                    borderColor: ['#FFF', '#FFF'],
+                    borderWidth: 4,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                ...commonChartOptions,
+                cutout: '70%',
+                plugins: {
+                    ...commonChartOptions.plugins,
+                    legend: {
+                        display: true,
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+
+        const studentsAbroadCtx = document.getElementById('turkishStudentsAbroadChart').getContext('2d');
+        const studentAbroadLabels = ['Germany', 'United States', 'Italy', 'United Kingdom', 'Canada', 'Poland'];
+        const wrappedStudentAbroadLabels = studentAbroadLabels.map(label => wrapLabel(label, 16));
+
+        new Chart(studentsAbroadCtx, {
+            type: 'bar',
+            data: {
+                labels: wrappedStudentAbroadLabels,
+                datasets: [{
+                    label: 'Estimated Number of Turkish Students (2024)',
+                    data: [14732, 9148, 5473, 5000, 4650, 3789],
+                    backgroundColor: [
+                        brilliantBlues.darkest,
+                        brilliantBlues.dark,
+                        brilliantBlues.medium,
+                        brilliantBlues.light,
+                        brilliantBlues.lightest,
+                        '#A0AEC0'
+                    ],
+                    borderColor: '#ffffff',
+                    borderWidth: 2,
+                    borderRadius: 5
+                }]
+            },
+            options: {
+                ...commonChartOptions,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        grid: {
+                            color: '#E2E8F0'
+                        },
+                        ticks: {
+                            font: {
+                                family: 'Inter'
+                            }
+                        }
+                    },
+                    y: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            font: {
+                                family: 'Inter',
+                                size: 14
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    ...commonChartOptions.plugins,
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
